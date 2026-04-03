@@ -2,7 +2,7 @@ import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { ScrollTrigger, SplitText } from "gsap/all";
 import { useRef } from "react";
-import { useMediaQuery } from "react-responsive";
+
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
@@ -11,12 +11,12 @@ function Hero() {
  
      /*const isMobile = useMediaQuery({ maxWidth: 767 });*/
     
-    useGSAP(() => {
-        gsap.to("#main", { opacity: 1, y: 0, duration: 1 , ease: "power1.inOut" , delay: 0.05 });
-        gsap.to("#intro", { opacity: 1, y: 0, duration: 1 , ease: "power1.inOut" , delay: 0.15 });
-        gsap.to("#view-cocktails", { opacity: 1, y: 0, duration: 1 , ease: "power1.inOut" , delay: 0.25 });
-        gsap.timeline({
-        scrollTrigger: {
+     useGSAP(() => {
+         gsap.to("#main", { opacity: 1, y: 0, duration: 1 , ease: "power1.inOut" , delay: 0.05 });
+         gsap.to("#intro", { opacity: 1, y: 0, duration: 1 , ease: "power1.inOut" , delay: 0.15 });
+         gsap.to("#view-cocktails", { opacity: 1, y: 0, duration: 1 , ease: "power1.inOut" , delay: 0.25 });
+         gsap.timeline({
+         scrollTrigger: {
             trigger: "#hero",
             start: "top top",
             end: "bottom top",
